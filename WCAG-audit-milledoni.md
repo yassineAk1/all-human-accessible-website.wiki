@@ -15,30 +15,30 @@ Oplossing in de code:
 
 ```<h2>Gifts</h2>```   
 ```
-* geslaagde tests in eigen woorden:
+geslaagde tests in eigen woorden:
 
-* Alle knoppen hebben namen of labels, zodat screenreaders weten waar ze voor zijn.
+Alle knoppen hebben namen of labels, zodat screenreaders weten waar ze voor zijn.
 
-* Alle afbeeldingen hebben alt-teksten, dus gebruikers weten wat er wordt getoond.
+Alle afbeeldingen hebben alt-teksten, dus gebruikers weten wat er wordt getoond.
 
-* Het kleurcontrast is sterk genoeg, waardoor tekst goed leesbaar is.
+Het kleurcontrast is sterk genoeg, waardoor tekst goed leesbaar is.
 
-* Het document heeft een titel, wat helpt bij oriëntatie in het browsertabblad.
+Het document heeft een titel, wat helpt bij oriëntatie in het browsertabblad.
 
-* De taal van de pagina is ingesteld met lang="en", zodat screenreaders de juiste uitspraak gebruiken.
+De taal van de pagina is ingesteld met lang="en", zodat screenreaders de juiste uitspraak gebruiken.
 
-* Formuliervelden hebben labels, dus ook met een screenreader is duidelijk wat je moet invullen.
+Formuliervelden hebben labels, dus ook met een screenreader is duidelijk wat je moet invullen.
 
-* Links zijn duidelijk benoemd, er staan geen lege of onduidelijke links.
+Links zijn duidelijk benoemd, er staan geen lege of onduidelijke links.
 
-* Lijsten zijn netjes opgebouwd, alle <li>-elementen staan in een <ul> of <ol>.
+Lijsten zijn netjes opgebouwd, alle <li>-elementen staan in een <ul> of <ol>.
 
-* De knoppen en links zijn groot genoeg om makkelijk aan te klikken of aan te raken.
+De knoppen en links zijn groot genoeg om makkelijk aan te klikken of aan te raken.
 
-* Er is een ‘skip to content’-link, zodat je snel naar de hoofdinhoud kunt springen met het toetsenbord.
+Er is een ‘skip to content’-link, zodat je snel naar de hoofdinhoud kunt springen met het toetsenbord.
 
-* Alt-teksten zijn niet te lang of onnodig uitgebreid, ze zeggen gewoon wat nodig is.
+Alt-teksten zijn niet te lang of onnodig uitgebreid, ze zeggen gewoon wat nodig is.
 
-* Er zijn geen verkeerde of ongeldige ARIA-attributen, alles is goed toegepast.
+Er zijn geen verkeerde of ongeldige ARIA-attributen, alles is goed toegepast.
 
-* Gebruikers kunnen zelf inzoomen op de pagina, er is geen beperking in de schaal ingesteld.
+Gebruikers kunnen zelf inzoomen op de pagina, er is geen beperking in de schaal ingesteld.```
