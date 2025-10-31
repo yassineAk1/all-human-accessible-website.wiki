@@ -74,4 +74,17 @@ de linkjes in de footer zijn ook goed zichtbaar door een zwarte border
 
 
 
+## screenreader test  
+De website is getest met een screen reader en de bevindingen zijn vastgelegd.
+Over het algemeen worden alle koppelingen goed benoemd.
+De screen reader leest de linkteksten duidelijk voor, waardoor het voor gebruikers zonder visuele input goed te volgen is waar de links naartoe leiden.
+
+Bij de gift listings worden soms ook de alt-teksten van iconen voorgelezen.
+Dat komt doordat er afbeeldingen zijn gebruikt in plaats van echte buttons.
+De screen reader ziet deze afbeeldingen als losse elementen en leest daarom de alt-tekst.   
+
+Verder viel op dat sommige teksten dubbel worden voorgelezen, vooral bij het nieuwsbriefveld en de zoekbalk.
+Waarschijnlijk komt dit doordat zowel het label als een placeholder wordt gelezen
+
+https://github.com/user-attachments/assets/736fde87-01f7-4b49-9193-70c9c481a373
 
