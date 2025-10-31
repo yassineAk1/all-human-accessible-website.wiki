@@ -11,10 +11,10 @@ Als je een niveau overslaat bijvoorbeeld direct van ```<h1>``` naar ```<h3>``` d
 
 In mijn geval ging het om de kop “Gifts”, die als ```<h3>``` stond zonder dat er een ```<h2>``` boven zat.
 
-Oplossing in de code:
+Oplossing in de code, een h2 boven toegevoegd:
 
-```<h2>Gifts</h2>```   
-```
+```<h2>Get gift inspiration in your inbox!</h2>```
+
 geslaagde tests in eigen woorden:
 
 Alle knoppen hebben namen of labels, zodat screenreaders weten waar ze voor zijn.
@@ -31,7 +31,7 @@ Formuliervelden hebben labels, dus ook met een screenreader is duidelijk wat je 
 
 Links zijn duidelijk benoemd, er staan geen lege of onduidelijke links.
 
-Lijsten zijn netjes opgebouwd, alle <li>-elementen staan in een <ul> of <ol>.
+Lijsten zijn netjes opgebouwd, alle ```<li>```-elementen staan in een ```<ul> of <ol>```.
 
 De knoppen en links zijn groot genoeg om makkelijk aan te klikken of aan te raken.
 
@@ -43,4 +43,35 @@ Er zijn geen verkeerde of ongeldige ARIA-attributen, alles is goed toegepast.
 
 Gebruikers kunnen zelf inzoomen op de pagina, er is geen beperking in de schaal ingesteld.
 
-## Handmatige tests
+## Handmatige tests   
+
+## keyboard test  
+bij de eerste tab kom je terecht bij een skip link links bove in de pagina, hiermee kan je naar de main content skippen op de pagina, wat hier naar de gifts verwijst 
+<img width="335" height="307" alt="image" src="https://github.com/user-attachments/assets/9bb22b05-96b5-4937-ab23-93bbe4059167" />
+
+Wanneer een gift-item in focus komt, verschijnt er een dunne zwarte border rondom het element.   
+<img width="1855" height="678" alt="image" src="https://github.com/user-attachments/assets/177dc609-8365-48bd-8066-87c3caa5b249" />
+
+De iconen in de navigatiebalk krijgen dezelfde duidelijke focusstijl met een zwarte rand, waardoor ook daar goed te zien is welk element actief is.   
+<img width="482" height="193" alt="image" src="https://github.com/user-attachments/assets/78bcbb6c-07c5-43c2-8cd3-c52b3626c99c" />
+<img width="462" height="159" alt="image" src="https://github.com/user-attachments/assets/329aa7bf-7f61-4d44-8c74-4e5de6dacc0b" />
+
+De zoekbalk verandert subtiel wanneer deze in focus komt.
+Het verschil is klein vanwege de kleuren rondom de zoekbalk, maar bij de focusstate verschijnt er een witte laag tussen de zwarte rand en de kleurverloop-animatie.   
+<img width="611" height="282" alt="image" src="https://github.com/user-attachments/assets/2dc02b61-2dcd-44a1-a912-06422eddbc70" />
+<img width="621" height="115" alt="image" src="https://github.com/user-attachments/assets/68cafb71-fa55-4112-a38e-c777b5e73f28" />
+
+de submit knop, hier gebeurd hetzelfde met de wit en zwarte border 
+<img width="626" height="123" alt="image" src="https://github.com/user-attachments/assets/89448314-d758-4802-a722-3fad3b3ae03f" />   
+
+het nieuwsbrief-formulier is goed toegankelijk.
+Wanneer het invoerveld in focus komt, verschijnt er een zwarte rand om het witte veld, waardoor het meteen duidelijk is waar je aan het typen bent.   
+<img width="964" height="102" alt="image" src="https://github.com/user-attachments/assets/4443fea0-abad-4625-af88-fd352ecc91c1" />   
+
+de linkjes in de footer zijn ook goed zichtbaar door een zwarte border 
+<img width="264" height="259" alt="image" src="https://github.com/user-attachments/assets/fc67d1ca-4185-4085-b2f8-8d7f4b5700ef" />
+
+
+
+
+
