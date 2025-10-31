@@ -9,7 +9,7 @@ Dat betekent dat de koppen (zoals ```<h1>```, ```<h2>```, ```<h3>```) niet netje
 Screenreaders gebruiken deze structuur om te begrijpen hoe een pagina is opgebouwd.
 Als je een niveau overslaat bijvoorbeeld direct van <h1> naar <h3> — dan raakt de logica verloren.
 
-In mijn geval ging het om de kop “Gifts”, die als <h3> stond zonder dat er een <h2> boven zat.
+```In mijn geval ging het om de kop “Gifts”, die als <h3> stond zonder dat er een <h2> boven zat.```
 
 Oplossing in de code:
 
