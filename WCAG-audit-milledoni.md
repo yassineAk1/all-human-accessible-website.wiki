@@ -41,4 +41,4 @@ Oplossing in de code:
 
 * Er zijn geen verkeerde of ongeldige ARIA-attributen, alles is goed toegepast.
 
-* Gebruikers kunnen zelf inzoomen op de pagina, er is geen beperking in de schaal ingesteld.```
+* Gebruikers kunnen zelf inzoomen op de pagina, er is geen beperking in de schaal ingesteld.
