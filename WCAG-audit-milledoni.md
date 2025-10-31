@@ -7,7 +7,7 @@ Lighthouse gaf één waarschuwing:
 “Kopelementen worden niet weergegeven in aflopende volgorde.”   
 Dat betekent dat de koppen (zoals ```<h1>```, ```<h2>```, ```<h3>```) niet netjes op volgorde staan.
 Screenreaders gebruiken deze structuur om te begrijpen hoe een pagina is opgebouwd.
-Als je een niveau overslaat bijvoorbeeld direct van <h1> naar <h3> — dan raakt de logica verloren.
+Als je een niveau overslaat bijvoorbeeld direct van <h1> naar <h3> dan raakt de logica verloren.
 
 ```In mijn geval ging het om de kop “Gifts”, die als <h3> stond zonder dat er een <h2> boven zat.```
 
