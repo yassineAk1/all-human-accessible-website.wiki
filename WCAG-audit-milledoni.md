@@ -14,7 +14,7 @@ In mijn geval ging het om de kop “Gifts”, die als ```<h3>``` stond zonder da
 Oplossing in de code:
 
 ```<h2>Gifts</h2>```   
-
+```
 * geslaagde tests in eigen woorden:
 
 * Alle knoppen hebben namen of labels, zodat screenreaders weten waar ze voor zijn.
@@ -41,4 +41,4 @@ Oplossing in de code:
 
 * Er zijn geen verkeerde of ongeldige ARIA-attributen, alles is goed toegepast.
 
-* Gebruikers kunnen zelf inzoomen op de pagina, er is geen beperking in de schaal ingesteld.
+* Gebruikers kunnen zelf inzoomen op de pagina, er is geen beperking in de schaal ingesteld.```
