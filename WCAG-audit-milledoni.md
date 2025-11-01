@@ -88,3 +88,16 @@ Waarschijnlijk komt dit doordat zowel het label als een placeholder wordt geleze
 
 https://github.com/user-attachments/assets/736fde87-01f7-4b49-9193-70c9c481a373
 
+
+## interactive elements test   
+
+
+
+
+https://github.com/user-attachments/assets/2ea12dcb-cb27-486b-8515-2696051e3ade
+
+
+
+
+
+## headings and landmarks test
