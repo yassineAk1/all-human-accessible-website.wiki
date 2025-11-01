@@ -97,7 +97,58 @@ https://github.com/user-attachments/assets/736fde87-01f7-4b49-9193-70c9c481a373
 https://github.com/user-attachments/assets/2ea12dcb-cb27-486b-8515-2696051e3ade
 
 
+Ik heb een interactieve elemententest gedaan op de filterfunctie, zoals te zien is in de video.
+De filter bestaat uit het volgende stukje code:
+
+```<form class="filters">
+  <fieldset>
+    <legend>I'm looking for a gift for...</legend>
+
+    <label for="relation">Who is it for?</label>
+    <select id="relation" name="relation">
+      <option value="">Select one</option>
+      <option value="boyfriend">Boyfriend</option>
+      <option value="girlfriend">Girlfriend</option>
+    </select>
+
+    <label for="age">Age</label>
+    <input id="age" type="number" name="age" placeholder="e.g. 25" min="0" max="120">
+
+    <label for="occasion">For which occasion?</label>
+    <select id="occasion" name="occasion">
+      <option value="">Select one</option>
+      <option value="birthday">Birthday</option>
+      <option value="anniversary">Anniversary</option>
+    </select>
+  </fieldset>
+</form>   
+```
+
+
+In de test is goed te horen hoe de screen reader reageert op de verschillende onderdelen van het formulier.
+Wanneer de gebruiker met Tab op een keuzelijst (dropdown) komt, kondigt de screen reader duidelijk aan dat het om een keuzelijst gaat.
+Daarna kun je de lijst openklappen en met de pijltjestoetsen door de verschillende opties navigeren.
+De screen reader leest elke optie voor, en zodra je er één selecteert, wordt die keuze bevestigd en sluit de dropdown automatisch.
+
+Ook bij het Age-filter werkt alles zoals het hoort.
+De screen reader leest duidelijk het getal voor dat wordt ingevoerd, zodat je weet wat er staat zonder te hoeven kijken.
+
+
+## landmarks test   
+Ik heb een landmark test uitgevoerd, zoals te zien is in de video.
+Daarin is te zien dat de website gebruikmaakt van duidelijke landmarks (zoals header, main, nav en footer), en dat deze ook op de juiste manier zijn gekoppeld.
+
+Tijdens de test heb ik laten zien dat je met de screen reader of toetsenbordnavigatie tussen de landmarks kunt springen, waardoor het makkelijk is om snel door de pagina te navigeren.
+Zo kun je bijvoorbeeld direct naar het nieuwsbrief-aanmeldformulier, de navigatie in de header of de footer gaan zonder eerst door alle tussenliggende content te hoeven tabben.   
+
+https://github.com/user-attachments/assets/da5d8c71-c450-46c4-b43e-b0b558173c60
 
 
 
-## headings and landmarks test
+## Heading test
+
+Ik heb een heading-test uitgevoerd, zoals te zien is in de video. Hierbij zijn alle elementen met een heading gemarkeerd, waardoor navigatie eenvoudiger wordt: je kunt direct naar de H1 met alle gifts, de H2 van de zoekbalk, of een H3 in de footer navigeren.   
+
+https://github.com/user-attachments/assets/9586348a-0101-48d9-9e2d-81a14bcaaf4c
+
+
